@@ -1,3 +1,9 @@
+## [1.1.143](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.142...1.1.143) (2026-11-29)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/core from 9.5.0 to 9.6.0 ([d413c05](https://github.com/salesforcecli/plugin-template-sf/commit/d413c05818dad7d60badd10871545dcef6e1d5ae))
+
 ## [1.1.142](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.141...1.1.142) (2026-11-23)
 
 ### Bug Fixes
