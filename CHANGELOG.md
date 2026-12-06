@@ -1,3 +1,9 @@
+## [1.1.145](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.144...1.1.145) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump websocket-driver from 0.7.5 to 0.8.3 ([23bb07d](https://github.com/salesforcecli/plugin-template-sf/commit/23bb07d83f8faa5ffac9b53205d73f43b4bac61d))
+
 ## [1.1.144](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.143...1.1.144) (2026-12-06)
 
 ### Bug Fixes
