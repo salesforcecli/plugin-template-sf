@@ -1,3 +1,9 @@
+## [1.1.144](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.143...1.1.144) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([28fe2e0](https://github.com/salesforcecli/plugin-template-sf/commit/28fe2e02aea3170384d59158868be7c8dbdccf5a))
+
 ## [1.1.143](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.142...1.1.143) (2026-11-29)
 
 ### Bug Fixes
