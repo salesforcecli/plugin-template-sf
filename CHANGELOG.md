@@ -1,3 +1,9 @@
+## [1.1.147](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.146...1.1.147) (2026-12-07)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/core from 5.1.12 to 5.1.15 ([cc635b9](https://github.com/salesforcecli/plugin-template-sf/commit/cc635b920a87c0fd10a784c47c8d26381a02699a))
+
 ## [1.1.146](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.145...1.1.146) (2026-12-06)
 
 ### Bug Fixes
