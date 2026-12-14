@@ -1,3 +1,9 @@
+## [1.1.150](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.149...1.1.150) (2026-12-14)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/kit from 4.0.10 to 4.0.12 ([98e89d5](https://github.com/salesforcecli/plugin-template-sf/commit/98e89d5f0d2d0742b9deebb7ac7821a0db77a2ce))
+
 ## [1.1.149](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.148...1.1.149) (2026-12-13)
 
 ### Bug Fixes
