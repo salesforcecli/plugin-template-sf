@@ -1,3 +1,9 @@
+## [1.1.151](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.150...1.1.151) (2026-12-16)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([8c211ad](https://github.com/salesforcecli/plugin-template-sf/commit/8c211ad6145cbe6b09512b4925fdb7d5dec01b39))
+
 ## [1.1.150](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.149...1.1.150) (2026-12-14)
 
 ### Bug Fixes
