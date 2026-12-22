@@ -1,3 +1,9 @@
+## [1.1.154](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.153...1.1.154) (2026-12-22)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.1.1 to 4.3.0 ([e27dffc](https://github.com/salesforcecli/plugin-template-sf/commit/e27dffc5e9531dd65540b99c153de4dea1f85d5c))
+
 ## [1.1.153](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.152...1.1.153) (2026-12-20)
 
 ### Bug Fixes
