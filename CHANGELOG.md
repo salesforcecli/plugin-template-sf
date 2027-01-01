@@ -1,3 +1,9 @@
+## [1.1.155](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.154...1.1.155) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.15 ([726eba1](https://github.com/salesforcecli/plugin-template-sf/commit/726eba1da84cd0ee255bf37fcc5e05addfd16738))
+
 ## [1.1.154](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.153...1.1.154) (2026-12-22)
 
 ### Bug Fixes
