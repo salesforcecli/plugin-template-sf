@@ -1,3 +1,9 @@
+## [1.1.157](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.156...1.1.157) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.23.1 to 8.23.4 ([8b3fc85](https://github.com/salesforcecli/plugin-template-sf/commit/8b3fc8520a201c8def6ab0d0452a244462892a9e))
+
 ## [1.1.156](https://github.com/salesforcecli/plugin-template-sf/compare/1.1.155...1.1.156) (2027-01-01)
 
 ### Bug Fixes
